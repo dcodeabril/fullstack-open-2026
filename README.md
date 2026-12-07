@@ -14,11 +14,13 @@ Curso oficial: https://fullstackopen.com/es/
 
 - Parte 0: 6 ejercicios enviados.
 - Parte 1: 14 ejercicios enviados.
-- Parte 2: 19 de 20 enviados; 2.20 queda pendiente y no se marcó.
-- Total: 39/116 (33,6%). Restan 69 para la meta 108/116 (93,1%).
-- El curso registra calificación 1–5, no porcentaje por pregunta; 105 ejercicios corresponden al grado 4 y 116 al grado 5.
+- Parte 2: 19 de 20 enviados; 2.20 queda pendiente.
+- Total enviado: 39/116 (33,6%).
+- Parte 3: 3.1–3.9 preparados y comprobados localmente; todavía no enviados.
+- Meta: 108/116 (93,1%); faltan 69 ejercicios registrados en el portal.
+- El curso usa calificación 1–5, no porcentaje por pregunta; 105 ejercicios corresponden al grado 4 y 116 al grado 5.
 - Repositorio público: https://github.com/dcodeabril/fullstack-open-2026
-- Soluciones preparadas con asistencia de IA están declaradas en los README de cada parte.
+- Soluciones con asistencia de IA están identificadas en los README de cada parte.
 
 ## Conceptos de Parte 0
 
@@ -37,3 +39,9 @@ Curso oficial: https://fullstackopen.com/es/
 - `map` muestra colecciones; `reduce` resume valores.
 - Axios conecta el frontend con APIs; `useEffect` permite cargar datos al abrir una vista.
 - Formularios controlados, filtrado y notificaciones mejoran la interacción.
+
+## Conceptos de Parte 3
+
+- Express define endpoints HTTP; el middleware procesa JSON, registra solicitudes y maneja rutas desconocidas.
+- El cliente React usa un proxy Vite para hablar con el backend local.
+- La API actual todavía guarda entradas en memoria; el siguiente bloque añade persistencia.
