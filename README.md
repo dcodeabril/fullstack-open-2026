@@ -12,10 +12,12 @@ Curso oficial: https://fullstackopen.com/es/
 
 ## Avance
 
-- Parte 0: 6 ejercicios registrados en el portal; repositorio público: https://github.com/dcodeabril/fullstack-open-2026
-- Parte 1: preparadas las tres apps (courseinfo, unicafe y anecdotes), ejercicios 1.1–1.14. Código declarado como asistido por IA; falta revisar y entregar en el portal.
-- Meta definida: 108 de 116 ejercicios (aprox. 93%). El curso usa calificación 1–5, no una nota porcentual por pregunta.
-- En el resumen oficial consultado, 105 ejercicios corresponden al grado 4; 116 al grado 5.
+- Parte 0: 6 ejercicios registrados.
+- Parte 1: 14 ejercicios registrados; apps courseinfo, unicafe y anecdotes.
+- Total: 20 ejercicios de 116 (17,2%). Restan 88 para la meta 108/116 (93,1%).
+- Nota: el curso registra calificación 1–5, no una nota porcentual por pregunta; 105 ejercicios equivalen a grado 4 y 116 a grado 5.
+- Repositorio público: https://github.com/dcodeabril/fullstack-open-2026
+- Los ejercicios preparados con asistencia de IA están identificados en los README correspondientes.
 
 ## Conceptos de Parte 0
 
