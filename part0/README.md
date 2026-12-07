@@ -1,6 +1,8 @@
 # Parte 0 — Fundamentos de las aplicaciones web
 
-Diagramas de los ejercicios 0.4–0.6.
+> Borrador didáctico preparado con asistencia de IA. Úsalo como referencia de estudio; antes de enviarlo, redacta y verifica tus propios diagramas para cumplir la política de autoría del curso.
+
+Diagramas de referencia para los ejercicios 0.4–0.6.
 
 ## 0.4 — Nueva nota en la aplicación tradicional
 
