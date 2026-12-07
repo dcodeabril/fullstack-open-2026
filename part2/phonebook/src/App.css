@@ -1,0 +1,19 @@
+.success {
+  color: #14532d;
+  background: #dcfce7;
+  border: 2px solid #22c55e;
+  border-radius: 4px;
+  margin: 0.5em 0;
+  padding: 0.5em;
+}
+
+.error {
+  color: #7f1d1d;
+  background: #fee2e2;
+  border: 2px solid #ef4444;
+  border-radius: 4px;
+  margin: 0.5em 0;
+  padding: 0.5em;
+}
+
+button { margin-left: 0.3em; }
